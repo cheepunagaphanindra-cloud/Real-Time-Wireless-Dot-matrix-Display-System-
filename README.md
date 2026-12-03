@@ -1,4 +1,4 @@
-# Real-Time User-Interactive Wireless Dot-Matrix Display System
+﻿# Real-Time User-Interactive Wireless Dot-Matrix Display System
 
 An embedded systems project built around the **NXP LPC2148** microcontroller. It drives an LED dot-matrix display and provides serial menu control for fixed, blinking, and scrolling text, along with real-time clock, temperature, and text/time editing features.
 
@@ -64,3 +64,8 @@ The repository contains multiple `main()` functions in demo files. Build the int
 
 The selected mode (`1`–`6`) is saved at EEPROM address `0x0001` and read during the main loop. Exact serial settings and module wiring should be taken from the source and adjusted to the board setup.
 
+## Notes
+
+- This README reflects the LPC2148 board used for the project; the checked-in µVision project metadata still says LPC2129 and needs correction as described above.
+- Several files are standalone experiments/demos. The project title does not mean all examples should be linked together with the main application.
+- No license, full schematic, or detailed flashing procedure is included in the repository.
