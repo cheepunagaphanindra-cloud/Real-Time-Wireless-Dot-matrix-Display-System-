@@ -78,3 +78,7 @@ The selected mode (`1`–`6`) is saved at EEPROM address `0x0001` and read durin
 3.HC-05_BLUETOOTH MODULE
 
 ![image alt](https://github.com/cheepunagaphanindra-cloud/Real-Time-Wireless-Dot-matrix-Display-System-/blob/c253580465d72f89be918203ab057903fc8a34e5/HC-05_BLUETOOTH_MODULE.jpg)
+
+4.LM35_TEMPERATURE SENSOR
+
+![image alt](https://github.com/cheepunagaphanindra-cloud/Real-Time-Wireless-Dot-matrix-Display-System-/blob/71fdb18b6fc2092125d11794e4b14a2b98ef06b9/LM35_TEMPERATURE_SENSOR.png)
