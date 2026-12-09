@@ -74,3 +74,7 @@ The selected mode (`1`–`6`) is saved at EEPROM address `0x0001` and read durin
 2.8X8 DOTMATRIX
 
 ![image alt](https://github.com/cheepunagaphanindra-cloud/Real-Time-Wireless-Dot-matrix-Display-System-/blob/a9edc9906c46679413ef8826d57e29bd03359272/8x8%20DOT%20MATRIX%20DISPLAY.jpeg)
+
+3.HC-05_BLUETOOTH MODULE
+
+![image alt](https://github.com/cheepunagaphanindra-cloud/Real-Time-Wireless-Dot-matrix-Display-System-/blob/c253580465d72f89be918203ab057903fc8a34e5/HC-05_BLUETOOTH_MODULE.jpg)
