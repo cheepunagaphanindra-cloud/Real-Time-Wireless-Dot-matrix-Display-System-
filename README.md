@@ -67,5 +67,10 @@ The selected mode (`1`–`6`) is saved at EEPROM address `0x0001` and read durin
 
 ## COMPONENTS
 
-1.8X8 DOTMATRIX
+1.LPC2148_MICROCONTROLLER_BOARD
+
+![image alt](https://github.com/cheepunagaphanindra-cloud/Real-Time-Wireless-Dot-matrix-Display-System-/blob/fc8bdb45808c20b122cb626dfaf7ae980a1718c5/LPC2148_BOARD.png)
+
+2.8X8 DOTMATRIX
+
 ![image alt](https://github.com/cheepunagaphanindra-cloud/Real-Time-Wireless-Dot-matrix-Display-System-/blob/a9edc9906c46679413ef8826d57e29bd03359272/8x8%20DOT%20MATRIX%20DISPLAY.jpeg)
