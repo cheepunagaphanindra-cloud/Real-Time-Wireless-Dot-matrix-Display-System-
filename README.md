@@ -63,3 +63,6 @@ The repository contains multiple `main()` functions in demo files. Build the int
 4. Use `7` to edit display text and `8` to edit RTC date/time. Follow the prompts sent over UART.
 
 The selected mode (`1`–`6`) is saved at EEPROM address `0x0001` and read during the main loop. Exact serial settings and module wiring should be taken from the source and adjusted to the board setup.
+
+
+![image alt](https://github.com/cheepunagaphanindra-cloud/Real-Time-Wireless-Dot-matrix-Display-System-/blob/a9edc9906c46679413ef8826d57e29bd03359272/8x8%20DOT%20MATRIX%20DISPLAY.jpeg)
